@@ -17,7 +17,7 @@ public class StatusController : ControllerBase
         var ambiente = _config["AMBIENTE"] ?? "Desenvolvimento";
         return Ok(new
         {
-            sistema = "CaririLog API (.NET 10)",
+            sistema = "CaririLog API (.NET 9)",
             status = "Online via Docker",
             ambiente = ambiente,
             servidor = Environment.MachineName
