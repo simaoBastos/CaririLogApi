@@ -1,0 +1,11 @@
+# docker-compose.yml
+services:
+    api-rastreamento:
+        build: .
+        container_name: caririlog_csharp_container
+        ports:
+            - "8085:8080"
+        environment:
+            - ASPNETCORE_ENVIRONMENT=Production
+            - AMBIENTE=Producao_SENAI_Cariri
+        restart: unless-stopped

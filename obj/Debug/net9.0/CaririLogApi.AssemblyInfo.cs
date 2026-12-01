@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CaririLogApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7f41fe8a4f4b1adbb5327b6ed90baaca83dd9f47")]
 [assembly: System.Reflection.AssemblyProductAttribute("CaririLogApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CaririLogApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
